@@ -4,7 +4,7 @@
 
 Welcome to my personal portfolio! I'm a Computer Science graduate with professional experience in software development and hands-on experience in data analysis, data visualization, and machine learning.
 
-I'm currently pursuing a Master's degree in Computer Engineering at the University of Tehran, specializing in Engineering Education.
+I'm currently pursuing a Master's degree in Engineering Sciences at the University of Tehran, specializing in Engineering Education.
 
 ## Technical Skills
 
@@ -33,7 +33,7 @@ Worked on reusable UI components and analytics tracking scripts across 180+ vend
 
 ## Education
 
-- **University of Tehran** — M.Sc. in Computer Engineering, Engineering Education
+- **University of Tehran** — M.Sc. in Engineering Sciences, Engineering Education
 - **Alzahra University** — B.Sc. in Computer Science
 
 ## Connect With Me
