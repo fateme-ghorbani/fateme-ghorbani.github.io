@@ -2,7 +2,7 @@
 
 **Computer Science Graduate | Data Analytics | Machine Learning**
 
-Welcome to my personal portfolio! I'm a Computer Science graduate with professional experience in software development and hands-on experience in data analysis, data visualization, and machine learning.
+Welcome to my personal portfolio! I'm a Computer Science graduate with professional experience in software development and hands-on experience in data Science ،data analysis, data visualization, and machine learning.
 
 I'm currently pursuing a Master's degree in Engineering Sciences at the University of Tehran, specializing in Engineering Education.
 
@@ -16,8 +16,8 @@ I'm currently pursuing a Master's degree in Engineering Sciences at the Universi
 
 ## Featured Projects
 
-- **Call Center Performance Analysis:** Analyzed call center data, investigated performance metrics, and developed an interactive dashboard to support data-driven decision-making.
 - **Discovering Smuggling Ports and Unconventional POIs Using Machine Learning:** Applied clustering techniques to AIS vessel data to explore unusual maritime activity patterns.
+- **Call Center Performance Analysis:** Analyzed call center data, investigated performance metrics, and developed an interactive dashboard to support data-driven decision-making.
 - **Diabetes Prediction Using Artificial Neural Networks:** Developed and evaluated a neural network model for diabetes prediction.
 - **Fashion MNIST Classification:** Experimented with machine learning and deep learning approaches for image classification.
 - **Apartment Rental Database:** Designed a relational database and practiced SQL queries and table relationships.
