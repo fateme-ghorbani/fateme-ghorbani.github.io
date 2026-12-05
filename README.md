@@ -1,21 +1,29 @@
 # Fatemeh Ghorbani
 
-**Computer Science Graduate | Data Analytics | Machine Learning**
+** Data Science | Data Analysis  | Machine Learning | Engineer Education**
 
 Welcome to my personal portfolio! I'm a Computer Science graduate with professional experience in software development and hands-on experience in data Science ،data analysis, data visualization, and machine learning.
 
 I'm currently pursuing a Master's degree in Engineering Sciences at the University of Tehran, specializing in Engineering Education.
 
-## Technical Skills
 
-- **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Excel
-- **Data Visualization:** Power BI, Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, classification, clustering, regression
-- **Tools:** Git, Jupyter Notebook
+## Technical Skills
+Programming: Python, SQL
+Data Analysis: Pandas, NumPy, Data Cleaning, EDA
+BI & Visualization: Excel, Power BI, Dashboard Development, KPI Reporting
+Statistics & Machine Learning: Statistical Analysis, Scikit-learn, Classification, Clustering, Regression
+Tools: Git, Jupyter Notebook
+
+## Educational Skills
+Educational Needs Analysis
+Learning Outcomes & Assessment
+Training Evaluation
+Learning Analytics
+Training Effectiveness Evaluation
 
 ## Featured Projects
 
+- **Educational Evaluation** University of Tehran | Under the supervision of Dr. Beigpourian | In Progress|Contributing to an educational evaluation project.
 - **Discovering Smuggling Ports and Unconventional POIs Using Machine Learning:** Applied clustering techniques to AIS vessel data to explore unusual maritime activity patterns.
 - **Call Center Performance Analysis:** Analyzed call center data, investigated performance metrics, and developed an interactive dashboard to support data-driven decision-making.
 - **Diabetes Prediction Using Artificial Neural Networks:** Developed and evaluated a neural network model for diabetes prediction.
